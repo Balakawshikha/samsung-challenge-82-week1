@@ -1,13 +1,13 @@
 Challenge 82: Solve for Tomorrow / Student Programs
 
-Domain 2 – Software Development & Cloud Technologies | Week 1 (Days 1–5)
+Domain 3 – Emerging Technologies | Week 1 (Days 1–5)
 
 1. Baseline Assessment (Day 1)
 
 • Assessment Completed: C Programming & Logic Baseline Quiz (W3Schools)
 • Score: 21 / 25 (84%)
-• Supporting Proof: baseline c
-• Self-Assessment: Strong foundation in C syntax, format specifiers, arithmetic operators, and conditional branching. Aiming to build deeper proficiency in loops, arrays, functions, and cloud/software development workflows in upcoming weeks.
+• Supporting Proof: baseline c.jpeg
+• Self-Assessment: Strong foundation in C syntax, format specifiers, arithmetic operators, and conditional branching. Aiming to build deeper proficiency in loops, arrays, functions, and emerging technology workflows in upcoming weeks.
 
 2. Environment Setup & Verification (Day 2)
 
@@ -16,7 +16,7 @@ Domain 2 – Software Development & Cloud Technologies | Week 1 (Days 1–5)
 
 3. Variables, Data Types, Input/Output & Conditionals (Days 3 & 4)
 
-• Supporting Proof: c code
+• Supporting Proof: c code.jpeg
 • Program Overview: Developed a slab-based salary calculator in C that reads the number of working days (int days) using scanf(), validates against invalid/non-positive inputs (days <= 0), and calculates tiered payouts across three slabs (1–3 days, 4–7 days, and 8+ days) using compound if / else if / else statements.
 • Execution Proof: Tested with days = 5, accurately outputting Your Salary is: 460.
 
